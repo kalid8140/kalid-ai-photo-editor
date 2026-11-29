@@ -1,0 +1,15 @@
+{
+  "name": "kalid-ai-photo-editor",
+  "version": "1.0.0",
+  "description": "Kalid AI Photo Editing Backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "multer": "^2.0.2",
+    "openai": "^6.0.0"
+  }
+}
